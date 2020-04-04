@@ -30,7 +30,7 @@ _**Sapphire được chọn làm kính**_
 
 ➞ Sapphire từ trước đến nay luôn là chất liệu được nhiều nhà thiết kế đồng hồ tin dùng vì sở hữu bên trong những tính năng độc đáo.
 
-➤➤➤ **Đồng hồ Mido có sử dụng máy Nhật không**, tìm hiểu bí mật về loại đồng hồ này: _**[https://ko-fi.com/Blog/Post/Ly-giai-suc-hut-cua-dong-ho-Mido-Commander-co-gi-W7W51I2OW](https://ko-fi.com/Blog/Post/Ly-giai-suc-hut-cua-dong-ho-Mido-Commander-co-gi-W7W51I2OW)**_
+➤➤➤ **Đồng hồ Mido có sử dụng máy Nhật không**, tìm hiểu bí mật về loại đồng hồ này: _**[https://ko-fi.com/post/Ly-giai-suc-hut-cua-dong-ho-Mido-Commander-co-gi-W7W51I2OW](https://ko-fi.com/post/Ly-giai-suc-hut-cua-dong-ho-Mido-Commander-co-gi-W7W51I2OW)**_
 
 ➞ Chi tiết hơn đó là khả năng chống trầy rất tốt và kho bị mờ đục trong một khoảng thời gian dài sửu dụng.
 
